@@ -28,3 +28,5 @@ To do this,
 # Done!
 
 Everything should be set! Run `zk2s start` at any time to start the application.
+
+Want to customize how kills look when posted to slack? [Read this.](https://github.com/vivace-io/zk2s/wiki/Customizing)
