@@ -12,7 +12,7 @@ To access these values, reference them in double brackets like this {{.Killmail.
 
 Please [see this page](https://golang.org/pkg/text/template/) for how templates are interpreted and executed.
 
-## On Killmail
+## On the Killmail Object
 
 The Killmail object is a CREST killmail object. As such, you can expect the values defined there to be completely accessible to your template.
 
