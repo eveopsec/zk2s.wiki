@@ -1,4 +1,4 @@
-Everything here is for v0.2 (currently on the develop Branch)
+# Version 0.2
 
 Available Wiki Documentation:
  - [Configuring the Application](https://github.com/vivace-io/zk2s/wiki/Configuring)
