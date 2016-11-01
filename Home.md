@@ -1,5 +1,5 @@
-# Version 0.2
+# Version 1.0
 
-Available Wiki Documentation:
- - [Configuring the Application](https://github.com/vivace-io/zk2s/wiki/Configuring)
- - [Customizing Slack Posts](https://github.com/vivace-io/zk2s/wiki/Customizing)
+Available Documentation:
+ - [Configuring](https://github.com/vivace-io/zk2s/wiki/Configuring)
+ - [Customization](https://github.com/vivace-io/zk2s/wiki/Customizing)
